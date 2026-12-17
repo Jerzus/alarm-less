@@ -11,15 +11,15 @@ kotlin {
 }
 
 android {
-    namespace = "com.malarm"
+    namespace = "io.github.jerzus.alarmless"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.malarm"
-        minSdk = 26
+        applicationId = "io.github.jerzus.alarmless"
+        minSdk = 34
         targetSdk = 36
-        versionCode = 13
-        versionName = "0.6.3"
+        versionCode = 1
+        versionName = "0.1.0"
     }
 
     buildTypes {
@@ -47,7 +47,7 @@ android {
     applicationVariants.all {
         outputs.all {
             (this as com.android.build.gradle.api.ApkVariantOutput).outputFileName =
-                "malarm.apk"
+                "alarmless.apk"
         }
     }
 }

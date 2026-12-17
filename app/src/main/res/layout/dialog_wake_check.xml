@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Under the Dismiss Challenge list: Wake Check, independent of the kind.
+     Padding on a wrapper: the dialog drops the root's own margins. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="8dp">
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/wake_check"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/wake_check"
+        android:textAppearance="@style/TextAppearance.Material3.BodyLarge" />
+</FrameLayout>

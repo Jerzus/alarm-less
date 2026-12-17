@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Large widget: up to three rings, one per line with its label. Text set by Widgets.refresh.
+     The background is its own view so Widget Opacity does not fade the text. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_background" />
+
+    <TextView
+        android:id="@+id/widget_text"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="4dp"
+        android:padding="12dp"
+        android:text="@string/no_alarms"
+        android:textColor="@color/widget_text"
+        android:textSize="16sp" />
+</FrameLayout>

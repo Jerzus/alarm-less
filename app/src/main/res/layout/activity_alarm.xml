@@ -43,6 +43,18 @@
         android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
         tools:text="Once" />
 
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
+        android:visibility="gone"
+        tools:text="Snoozed until 7:10"
+        tools:visibility="visible" />
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -60,16 +72,43 @@
             android:text="@string/snooze"
             android:textSize="22sp" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/custom"
-            style="@style/Widget.Material3.Button.TonalButton"
+        <!-- How far the Snooze press has got (max = HOLD_MS). -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/snooze_progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <!-- Type and Math: the prompt (not selectable) and the answer. -->
+        <TextView
+            android:id="@+id/prompt"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:layout_marginBottom="8dp"
-            android:minHeight="72dp"
-            android:text="@string/custom"
-            android:textSize="22sp" />
+            android:gravity="center"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall"
+            android:textIsSelectable="false"
+            android:visibility="gone"
+            tools:text="the morning sun climbs"
+            tools:visibility="visible" />
+
+        <io.github.jerzus.alarmless.AnswerField
+            android:id="@+id/answer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="@string/answer"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLines="1"
+            android:minHeight="48dp"
+            android:textSize="22sp"
+            android:visibility="gone"
+            tools:visibility="visible" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/dismiss"
@@ -80,6 +119,15 @@
             android:minHeight="72dp"
             android:text="@string/dismiss"
             android:textSize="22sp" />
+
+        <!-- Hold, and Type/Math before the prompt: how far the press has got (max = HOLD_MS). -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/hold_progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"
+            tools:visibility="visible" />
     </LinearLayout>
 
     </LinearLayout>

@@ -1,4 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Malarm" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.AlarmLess" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- The Monochrome Accent, and System on a monochrome phone: black text on
+         white in light mode, white on black in dark (mono_* switch in
+         values-night), greys only for lines and filled areas. Every colour
+         role Material's own dynamic colour overlay sets, minus the error and
+         fixed ones. -->
+    <style name="ThemeOverlay.AlarmLess.Monochrome" parent="">
+        <item name="colorPrimary">@color/mono_ink</item>
+        <item name="colorPrimaryDark">@android:color/black</item>
+        <item name="colorOnPrimary">@color/mono_paper</item>
+        <item name="colorPrimaryInverse">@color/mono_paper</item>
+        <item name="colorPrimaryContainer">@color/mono_ink</item>
+        <item name="colorOnPrimaryContainer">@color/mono_paper</item>
+        <item name="colorSecondary">@color/mono_ink</item>
+        <item name="colorOnSecondary">@color/mono_paper</item>
+        <item name="colorSecondaryContainer">@color/mono_fill</item>
+        <item name="colorOnSecondaryContainer">@color/mono_ink</item>
+        <item name="colorTertiary">@color/mono_ink</item>
+        <item name="colorOnTertiary">@color/mono_paper</item>
+        <item name="colorTertiaryContainer">@color/mono_fill</item>
+        <item name="colorOnTertiaryContainer">@color/mono_ink</item>
+        <item name="android:colorBackground">@color/mono_paper</item>
+        <item name="colorOnBackground">@color/mono_ink</item>
+        <item name="colorSurface">@color/mono_paper</item>
+        <item name="colorOnSurface">@color/mono_ink</item>
+        <item name="colorSurfaceVariant">@color/mono_fill</item>
+        <item name="colorOnSurfaceVariant">@color/mono_ink_soft</item>
+        <item name="colorSurfaceInverse">@color/mono_ink</item>
+        <item name="colorOnSurfaceInverse">@color/mono_paper</item>
+        <item name="colorSurfaceBright">@color/mono_fill</item>
+        <item name="colorSurfaceDim">@color/mono_paper</item>
+        <item name="colorSurfaceContainerLowest">@color/mono_paper</item>
+        <item name="colorSurfaceContainerLow">@color/mono_fill</item>
+        <item name="colorSurfaceContainer">@color/mono_fill</item>
+        <item name="colorSurfaceContainerHigh">@color/mono_fill</item>
+        <item name="colorSurfaceContainerHighest">@color/mono_fill</item>
+        <item name="colorOutline">@color/mono_line</item>
+        <item name="colorOutlineVariant">@color/mono_divider</item>
+        <item name="android:textColorPrimary">@color/mono_ink</item>
+        <item name="android:textColorSecondary">@color/mono_ink_soft</item>
+        <item name="android:textColorTertiary">@color/mono_ink_soft</item>
+        <item name="android:textColorHint">@color/mono_line</item>
+        <item name="android:textColorPrimaryInverse">@color/mono_paper</item>
+        <item name="android:textColorAlertDialogListItem">@color/mono_ink</item>
+    </style>
 </resources>

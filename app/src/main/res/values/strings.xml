@@ -1,13 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Malarm</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">AlarmLess</string>
     <string name="add_alarm">Add alarm</string>
     <string name="new_alarm">New alarm</string>
     <string name="edit_alarm">Edit alarm</string>
     <string name="delete">Delete</string>
     <string name="dismiss">Dismiss</string>
     <string name="snooze">Snooze</string>
-    <string name="custom">Custom</string>
+    <string name="hold_to_dismiss">Hold to dismiss</string>
+    <string name="dismiss_challenge_format">Dismiss: %1$s</string>
+    <string name="dismiss_challenge_wake_check_format">Dismiss: %1$s + wake check</string>
+    <string name="wake_check">Wake check</string>
+    <string name="wake_check_at">Wake check at %1$s</string>
+    <string name="still_awake">Still awake?</string>
+    <string name="im_awake">I\'m awake</string>
+    <string name="wake_check_delay">Wake check after</string>
+    <string name="wake_check_answer">Wake check answer time</string>
+    <string name="test">Test</string>
+    <string name="test_ring">Test ring</string>
+    <string name="test_refused">No test ring while an alarm is ringing</string>
+    <!-- "left" does not inflect in English, so no plural is needed. -->
+    <string name="snooze_left" tools:ignore="PluralsCandidate">Hold to snooze (%1$d left)</string>
+    <string name="ringing">Ringing</string>
+    <string name="snoozed_until">Snoozed until %1$s</string>
+    <string name="skip_next">Skip next</string>
+    <string name="undo_skip">Undo skip</string>
+    <string name="skips">Skips %1$s</string>
+    <string name="skip">Skip</string>
+    <string name="undo">Undo</string>
+    <string name="alarm_at">Alarm at %1$s</string>
+    <string name="skipped_at">Skipped %1$s</string>
+    <string name="upcoming_channel_name">Upcoming alarm</string>
+    <string name="no_alarms">No alarms</string>
+    <string name="widget_small_description">Next alarm</string>
+    <string name="widget_large_description">Next three alarms</string>
+    <string name="refused_during_occurrence">Not while an alarm is ringing or snoozed</string>
     <string name="repeat">Repeat</string>
     <string name="date">Date</string>
     <string name="date_format">%1$s: %2$s</string>
@@ -37,16 +64,16 @@
     <string name="alarm_saved">Alarm saved</string>
     <string name="alarm_will_never_ring">This alarm will never ring and was disabled</string>
     <string name="will_ring_in">Will ring in %1$s</string>
+    <string name="alarm_volume_zero">Alarm volume is 0: this alarm will be silent</string>
     <string name="weeks_days">%1$d w %2$d d</string>
     <string name="days_hours">%1$d d %2$d h</string>
     <string name="hours_minutes">%1$d h %2$d min</string>
     <string name="minutes_only">%1$d min</string>
-    <string name="hours_only">%1$d h</string>
     <string name="ringtone_default">Default</string>
     <string name="silent">Silent</string>
     <string name="notifications_permission_denied">Notifications are disabled. Alarms may not ring on time.</string>
     <string name="notifications_required_title">Notifications required</string>
-    <string name="notifications_required_message">Malarm needs notification permission.</string>
+    <string name="notifications_required_message">AlarmLess needs notification permission.</string>
     <string name="allow_notifications">Allow notifications</string>
     <string name="open_settings">Open settings</string>
     <string name="full_screen_permission_denied">Full-screen alerts are disabled. Alarms may not appear over the lock screen.</string>
@@ -54,10 +81,15 @@
     <string name="allow">Allow</string>
     <string name="settings">Settings</string>
     <string name="snooze_duration">Snooze duration</string>
+    <string name="snooze_limit">Snooze limit</string>
+    <string name="challenge_difficulty">Challenge difficulty</string>
+    <string name="app_accent">App accent</string>
+    <string name="widget_accent">Widget accent</string>
+    <string name="widget_opacity">Widget opacity</string>
+    <string name="percent_format">%d%%</string>
+    <string name="answer">Answer</string>
     <string name="minutes_format">%1$d min</string>
     <string name="version">Version</string>
-    <string name="github">GitHub</string>
-    <string name="fdroid">F-Droid</string>
     <string name="version_format">%1$s (%2$d)</string>
     <string name="export_alarms">Export alarms</string>
     <string name="import_alarms">Import alarms</string>
@@ -88,4 +120,14 @@
     <string name="clear_log_confirm">Clear all event log entries?</string>
     <string name="clear_log_title">Clear event log</string>
     <string name="log_cleared">Log cleared</string>
+    <string name="timer">Timer</string>
+    <string name="timer_sound">Timer sound</string>
+    <string name="open">Open</string>
+    <string name="stopwatch">Stopwatch</string>
+    <string name="stopwatch_channel_name">Stopwatch</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="lap">Lap</string>
+    <string name="reset">Reset</string>
 </resources>

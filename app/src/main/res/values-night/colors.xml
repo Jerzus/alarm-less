@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_background">@android:color/system_surface_container_dark</color>
+    <color name="widget_text">@android:color/system_primary_dark</color>
+
+    <color name="mono_ink">#FFFFFF</color>
+    <color name="mono_paper">#000000</color>
+    <color name="mono_ink_soft">#E0E0E0</color>
+    <color name="mono_line">#9E9E9E</color>
+    <color name="mono_divider">#3D3D3D</color>
+    <color name="mono_fill">#1F1F1F</color>
+</resources>

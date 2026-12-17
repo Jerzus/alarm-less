@@ -35,6 +35,28 @@
             android:layout_height="wrap_content"
             android:textAppearance="@style/TextAppearance.Material3.BodySmall"
             tools:text="Once" />
+
+        <!-- "Ringing" / "Snoozed until 7:10" while the Alarm has an Occurrence,
+             "Skips 8:00 FRI" while its next Occurrence is skipped. -->
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+            android:textColor="?attr/colorPrimary"
+            android:visibility="gone"
+            tools:text="Ringing"
+            tools:visibility="visible" />
+
+        <!-- "Skip next" / "Undo skip": enabled repeating Alarms only. -->
+        <Button
+            android:id="@+id/skip"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:text="@string/skip_next"
+            tools:visibility="visible" />
     </LinearLayout>
 
     <com.google.android.material.materialswitch.MaterialSwitch

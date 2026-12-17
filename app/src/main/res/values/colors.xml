@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget colours: the system's role colours, so the launcher re-resolves
+         them itself when the wallpaper or dark mode changes. They resolve in
+         this app's package, so on One UI 9 they get its third-party palette,
+         not the chosen one: Widgets.refresh reads the theme too (PhoneTheme). -->
+    <color name="widget_background">@android:color/system_surface_container_light</color>
+    <color name="widget_text">@android:color/system_primary_light</color>
+
+    <!-- ThemeOverlay.AlarmLess.Monochrome, light mode. -->
+    <color name="mono_ink">#000000</color>
+    <color name="mono_paper">#FFFFFF</color>
+    <color name="mono_ink_soft">#424242</color>
+    <color name="mono_line">#757575</color>
+    <color name="mono_divider">#D6D6D6</color>
+    <color name="mono_fill">#EEEEEE</color>
+</resources>

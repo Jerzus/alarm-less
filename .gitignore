@@ -7,3 +7,7 @@ local.properties
 /captures
 .externalNativeBuild
 .cxx
+.kotlin/
+.claude/
+*.jks
+*.keystore

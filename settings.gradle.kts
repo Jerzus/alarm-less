@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "malarm"
+rootProject.name = "alarmless"
 include(":app")
